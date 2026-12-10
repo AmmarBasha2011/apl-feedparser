@@ -1,0 +1,20 @@
+{
+  "name": "feedparser",
+  "package": "feedparser",
+  "version": "1.0.0",
+  "title": "مكتبة feedparser للغة APL",
+  "description": "مكتبة feedparser للغة APL. كلمات عربية للغة APL تلف حزمة feedparser.",
+  "entry": "feedparser_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "feedparser"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "feedparser"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-feedparser"
+}
